@@ -1,0 +1,25 @@
+target_role: "Data Analyst"
+target_city: "Bengaluru"
+
+keywords:
+  - "SQL"
+  - "Python"
+  - "Power BI"
+  - "Tableau"
+  - "data pipeline"
+  - "ETL"
+
+my_skills:
+  - "SQL"
+  - "Python"
+  - "Excel"
+  - "pandas"
+  - "data visualisation"
+
+experience_years: 3
+
+# Path to the SQLite database file (relative to repo root or absolute)
+db_path: "edgedash.db"
+
+# Jobs with a fit score below this value are hidden from the dashboard
+min_fit_score: 60
